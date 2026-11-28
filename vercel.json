@@ -117,6 +117,31 @@
       "permanent": true
     },
     {
+      "source": "/warehouse-receiving-contact-tow-doral.html",
+      "destination": "/fleet-towing-single-contact-doral.html",
+      "permanent": true
+    },
+    {
+      "source": "/vehicle-description-before-towing-miami.html",
+      "destination": "/what-information-to-give-tow-truck-dispatcher-miami.html",
+      "permanent": true
+    },
+    {
+      "source": "/towing-car-from-shared-driveway-virginia-gardens.html",
+      "destination": "/driveway-towing-preparation-virginia-gardens.html",
+      "permanent": true
+    },
+    {
+      "source": "/towing-vehicle-with-cargo-medley.html",
+      "destination": "/equipment-dimensions-tow-request-medley.html",
+      "permanent": true
+    },
+    {
+      "source": "/towing-to-home-before-repair-hollywood.html",
+      "destination": "/towing-hollywood.html",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
